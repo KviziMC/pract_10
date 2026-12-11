@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  background: #6b8e8e;
+  color: #fff;
+  padding: 16px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.hero-title {
+  font-size: 100px;
+  font-weight: 200;
+  font-family: Georgia, serif;
+}
+
+.hero-subtitle {
+  margin-bottom: 20px;
+}
+
+.hero,
+.featured,
+.hold-still {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 60px 24px;
+}
+
+.btn {
+  border: none;
+  cursor: pointer;
+  padding: 12px 24px;
+}
+
+.btn-primary {
+  background: #6b8e8e;
+  color: #fff;
+}
+
+.btn-small {
+  background: #a8d8dc;
+  margin-top: 12px;
+}
+
+.collection {
+  background: #f5fafa;
+  padding: 60px 0;
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.book-card {
+  background: #fff;
+  padding: 16px;
+}
+
+
+.book-card-title { 
+  margin-top: 15px;
+}
+
+.book-card-image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.price {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.price-old {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.footer {
+  background: #6b8e8e;
+  color: #fff;
+  padding: 40px 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.featured-image,
+.hold-still-image {
+  width: 100%;
+}
+
+.featured-title,
+.hold-still-title {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.featured-desc,
+.hold-still-desc {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.featured-subtitle {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin: 24px 0 8px;
+}
+
+.featured-author,
+.hold-still-author {
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hold-still-genre {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+  .hero,
+  .featured,
+  .hold-still,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
